@@ -51,15 +51,6 @@ In the app:
 
 The PDF must be indexed in the current Streamlit session before you can ask questions. If you restart the app, upload and index it again.
 
-## Command-line usage
-
-The command-line script indexes a PDF and answers one question:
-
-```powershell
-python rag_basic.py "path\to\document.pdf" "What is the main topic?"
-```
-
-It also requires `GOOGLE_API_KEY` to be set in `.env`.
 
 ## Notes
 
