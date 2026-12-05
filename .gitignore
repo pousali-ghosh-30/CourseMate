@@ -1,0 +1,19 @@
+﻿# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local vector database and temporary files
+chroma_db/
+*.tmp
+*.log
